@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopClone — Mobile Starter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">ShopClone</div>
+    <input id="searchInput" type="search" placeholder="Search products..." />
+    <button id="openCartBtn" type="button">Cart (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <nav id="categoryBar" class="categories"></nav>
+
+  <main>
+    <p id="statusMsg" class="status"></p>
+    <section id="productGrid" class="grid"></section>
+  </main>
+
+  <aside id="cartDrawer" class="drawer hidden" aria-label="Shopping Cart">
+    <div class="drawer-head">
+      <h2>Your Cart</h2>
+      <button id="closeCartBtn" type="button">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="drawer-foot">
+      <div>Total: ₹<span id="cartTotal">0</span></div>
+      <form id="checkoutForm">
+        <input id="custName" type="text" placeholder="Full Name" required />
+        <input id="custPhone" type="tel" placeholder="Phone (10 digits)" required />
+        <input id="custAddress" type="text" placeholder="Delivery Address" required />
+        <button type="submit">Place Order (COD)</button>
+      </form>
+      <p id="orderMsg" class="status"></p>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
